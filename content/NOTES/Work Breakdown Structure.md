@@ -2,6 +2,9 @@ ___
 Instructional Area(s): [[Operations]], [[Strategic Management]]
 Tags: #tool 
 
+IMPORTANT PARTS: 
+[[WBS Dictionary]] & [[WBS Thesaurus]]
+
 Project management tool - divides complex projects into smaller, manageable components. Takes 100% of the total scope and splits into, focusing on deliverables.
 
 Goal is to define all deliverables, clarify scope, and facilitate planning, organizing resources, and controlling. 
@@ -23,3 +26,5 @@ WBS has many levels, most projects use 3-5. Typical levels here:
    The exact steps a person would perform, often used in detailed scheduling tools like [[Gantt Charts]] or [[Project Software]].
 
 The higher levels are strategic and show what will be done, lower are practical and show how it is done. 
+
+very very important in BMA cluster

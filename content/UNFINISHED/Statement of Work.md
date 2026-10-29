@@ -11,3 +11,6 @@ For a criterion to be effective, it must be:
 3. Binary - yes or no (criteria met or not met)
 
 Example of something cool to say: "We need to refer back to the **Statement of Work** to see if the specific **Deliverables** and **Service Standards** were met. If they weren't, we have the grounds to withhold the final **Milestone Payment**."
+
+# TYPES OF SOWs
+do this buby

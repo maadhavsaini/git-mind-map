@@ -3,7 +3,7 @@ Instructional Area: [[Economics]]
 Tags: #concept
 
 One of the [[Economic Systems]].
-A blend of [[Market Economy]] principles, like private ownership, competition, and profit motive, with government intervention in certain services and areas. Virtually every modern country uses this. Its just too tuff ✌️
+A blend of [[Market Economy]] principles, like private ownership, competition, and profit motive, with government intervention in certain services and areas. Virtually every modern country uses this.
 Governments step into:
 1. Regulations - minimum wage, food safety laws, environmental laws, etc etc
 2. Public services - schools, hospitals, roads, military

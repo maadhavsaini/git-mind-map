@@ -7,7 +7,7 @@ The rivalry between companies to win over customers by offering the best combina
 1. Perfect Competition
    Many businesses selling identical products, no single business controls the price. Leads to a need for innovation
 2. Monopolistic Competition
-   Many businesses selling similar but differentiated products
+   Many businesses selling similar but kinda differentiated products
 3. Oligopoly
    A few large companies dominate the market (Bell vs Rogers, Coke vs Pepsi)
 4. Monopoly

@@ -5,11 +5,11 @@ Tags: #concept
 [[Leading]] in [[Teams]] is harder than leading individuals
 ## Stages of Group Work
 ==this isn't linear, it goes back and forth often== - known as Punctured Equilibrium
-![[Pasted image 20260421155042.png]]
+![[Pasted image 20260721070134.png]]
 
 Groups are very cohesive when they pertain towards:
 1. Similar - people of similar background
-2. Stability - no underlying circumstances (TMUN Germany 👀)
+2. Stability - no underlying circumstances 
 3. Size - not good when too big, depends when too small
 4. Support - how they can support each others
 5. Satisfaction - if there're happy within the group
