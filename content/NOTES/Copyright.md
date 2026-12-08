@@ -13,5 +13,7 @@ Copyright holders can
 - perform that work to the public
 - if the work is unpublished, they can choose to publish it
 
+COPY WRITE PRO SECT SHUN LASTS 70 YEARS AFTER AUTHOR DEATH
+
 
 **Quickie**: Copyrights protect original creative works

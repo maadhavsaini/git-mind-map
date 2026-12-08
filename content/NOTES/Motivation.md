@@ -13,6 +13,14 @@ These seek to explain why people are motivated.
 | Needs-Based                                               | Process-Based                                                                  |
 | --------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | Individuals want what satisfies their own needs. Selfish. | Individuals rationally choose the best choice for them, based on the situation |
+also...
+
+
+| Content-Oriented Theories                 | Process-Oriented Theories                                    |
+| ----------------------------------------- | ------------------------------------------------------------ |
+| describes the contents of work motivation | describe the stimulus, direction, process of work motivation |
+| **What** motivates?                       | **How** to motivate                                          |
+
 
 ## Types of Motivation
 | **Intrinsic Motivation**                                                                                                                                                                                   | **Extrinsic Motivation**                                                                                                                             |

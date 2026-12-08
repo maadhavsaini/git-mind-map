@@ -27,4 +27,4 @@ Thus any goals you make should answer yes to each of the three questions. Make g
 
 It takes experience to know where to set the goals for employees.
 
-This is process-based, as well as [[Equity Theory]] :0
+This is process-based, as well as [[Adams' Equity Theory]] :0

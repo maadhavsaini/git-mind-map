@@ -12,4 +12,6 @@ trademarks work to protect a business's logo integrity. Basically, if KFC files 
 
 called **trade***mark* cuz trademarks protect a business's "*mark*", ie what makes them known in their **trade** 👀
 
+if someone infringes on your trademark, like by making a logo very similar to yours, you can file an infringement lawsuit on them
+
 **Quickie**: Trademarks protect brand identifiers

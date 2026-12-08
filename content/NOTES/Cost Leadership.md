@@ -18,7 +18,7 @@ Features of a Cost Leader:
 - Budgets and spending reports are the most important control tools
 - Any capital investments are made to reduce costs
 - Cost Leaders utilize [[Economics of Scale]] to their advantage, and thus always strive to grow - they are never big enough
-SUMMARY: Cost Leaders focus on reducing costs throughout the board[^1] through standardization, economics of scale, and [[lean]] processes.![[Screenshot 2026-04-13 at 3.07.13 PM.png|322]]By investing in new technologies, businesses move the 'sweet spot' downwards and to the right. This means production volume increases while product unit cost decreases.
+SUMMARY: Cost Leaders focus on reducing costs throughout the board[^1] through standardization, economics of scale, and [[Lean]] processes.![[Screenshot 2026-04-13 at 3.07.13 PM.png|322]]By investing in new technologies, businesses move the 'sweet spot' downwards and to the right. This means production volume increases while product unit cost decreases.
 
 Mantra: REDUCE COSTS
 

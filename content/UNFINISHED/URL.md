@@ -2,7 +2,7 @@ ___
 Instructional Area: [[Information Management]]
 Tags: #tool  
 
-> [!important] this is so important
+> [!important] this is so important <- only for pbm tho
 
 the complete address used to locate a resource on the internet
 example: https://www.mangophonk.com/products/shoes?id=25#reviews

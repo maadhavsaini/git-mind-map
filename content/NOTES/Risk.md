@@ -20,7 +20,7 @@ When businesses deal with risk, they may act:
 2. Bounded Rational: use the first solution that works[^2]
 
 To conduct these actions, we use:
-**Data Mining**: take huge amounts of data, run it through algorithms to find relationships 
+**[[Data Mining]]**: take huge amounts of data, run it through algorithms to find relationships 
 **Regression Analysis**: predict future events, quantitative, needs past history in order to determine future events
 
 Everyone takes different amounts of risks. The more risk-averse you are, the less comfortable you are with taking risks.
